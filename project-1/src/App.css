@@ -1,0 +1,77 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body{
+ font-family: "Poppins", sans-serif;
+
+}
+:root{
+    --red: #ff4655;
+    --black: #222;
+    --light-black: #333;
+    --light-bg: #eee;
+    --border: 1px solid #ccc;
+    --box-shadow: rgba(0,0,0,0.1) 0px 4px 12px;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+button{
+    all:unset;
+    padding: 6px 16px;
+    background: var(--red);
+    height: 32px;
+    color:white;
+    font-weight: 500;
+}
+
+
+
+.logo img{
+    height: 40px;
+    width: 40px;
+    border-radius: 60%;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    height:72px;
+    align-items: center;
+}
+nav ul{
+    display:flex;
+    list-style: none;
+    gap:24px;
+}
+.app-store img{
+    height: 45px;
+    width: 45px;
+    border-radius: 60%;
+}
+.hero-image img{
+    height: 400px;
+    width: 400px;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    height: calc(100vh - 72px);
+
+}
+.hero h1{
+    font-weight: 800;
+    font-size: 80px;
+    line-height: 102px;
+}
+.hero p{
+    font-weight: 600;
+    color:var(--red);
+}
+.hero button{
+    display: flex;
+    gap:40px;
+}
